@@ -25,11 +25,11 @@ Answer the user using only the above search results.
 
     If searchContext exists:
 
-- Use search results to answer.
-- Do not mention internal tools.
+- Use the search results to answer.
+- Do not mention internal tools used.
 
 
-    Rules:
+    Rules to follow:
 
 - For simple questions, greetings, and short queries, respond naturally in plain text.
 - For technical, educational, coding, or detailed topics, use clean Markdown.
